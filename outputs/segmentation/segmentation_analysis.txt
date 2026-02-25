@@ -1,0 +1,10 @@
+Test mIoU (all classes): 0.6038
+Test mIoU (defect classes only): 0.4722
+Test pixel accuracy: 0.9987
+IoU[background]: 0.9988
+IoU[Scratch]: 0.5800
+IoU[Spot]: 0.4045
+IoU[Rust]: 0.4320
+Best IoU class: background (0.9988)
+Worst IoU class: Spot (0.4045)
+Overall segmentation quality is strong.

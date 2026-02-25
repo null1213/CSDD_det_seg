@@ -1,0 +1,8 @@
+path: /root/project2/data/CSDD_det/CSDD_det
+train: images/train2017
+val: images/val2017
+test: images/test2017
+names:
+- Scratch
+- Rust
+- Spot

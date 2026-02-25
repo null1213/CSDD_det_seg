@@ -1,0 +1,6 @@
+Overall mAP50-95: 0.3499
+Overall mAP50: 0.6198
+Model quality is moderate; more data augmentation/tuning may improve localization quality.
+Best class: Scratch (0.5457)
+Worst class: Spot (0.2010)
+Class performance gap: 0.3447
